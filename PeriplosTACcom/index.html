@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERIPLOS TAC - Topografía para construcción en Granada</title>
+    <meta name="description" content="Servicios de topografía, replanteo, MDT y control de obra en Granada. Levantamientos con GNSS, drones y estaciones totales.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="4" fill="#c47f17"/>
+                    <path d="M20 8L28 14V26L20 32L12 26V14L20 8Z" stroke="white" stroke-width="2" fill="none"/>
+                    <circle cx="20" cy="20" r="3" fill="white"/>
+                    <line x1="20" y1="11" x2="20" y2="17" stroke="white" stroke-width="1.5"/>
+                    <line x1="20" y1="23" x2="20" y2="29" stroke="white" stroke-width="1.5"/>
+                    <line x1="14" y1="15" x2="17" y2="17.5" stroke="white" stroke-width="1.5"/>
+                    <line x1="26" y1="15" x2="23" y2="17.5" stroke="white" stroke-width="1.5"/>
+                </svg>
+                <div>
+                    <div style="font-size: 1.3rem; font-weight: 800; color: var(--primary); line-height: 1; letter-spacing: 0.5px;">PERIPLOS</div>
+                    <div style="font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 2px; margin-top: 2px;">TOPOGRAFÍA</div>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#sobre">Sobre nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto" class="btn-primary">Contacto</a>
+            </nav>
+            <div class="quick-actions">
+                <a href="https://wa.me/34625335815?text=Hola%20PERIPLOS%20TAC" class="btn-ghost">WhatsApp</a>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#sobre">Sobre nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+            <a href="https://wa.me/34625335815?text=Hola%20PERIPLOS%20TAC" class="btn-primary">WhatsApp</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 class="hero-title">Levantamientos, replanteos y MDT en Granada. Datos listos para CAD y obra.</h2>
+            <p class="hero-subtitle">Periplos TAC — Topografía para la construcción con precisión profesional.</p>
+            <p class="hero-description">Medición de confianza: entrega rápida, informes firmados y soporte en obra.</p>
+            <div class="hero-ctas">
+                <a href="#contacto" class="btn btn-primary">Solicitar presupuesto</a>
+                <a href="#proyectos" class="btn btn-ghost">Ver proyectos</a>
+                <a href="tel:+34625335815" class="btn btn-ghost">Llamar ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="container" style="max-width: 900px;">
+            <h2 class="section-title">Sobre nosotros</h2>
+            <div class="section-content">
+                <p>PERIPLOS TOPOGRAFÍA APLICADA A LA CONSTRUCCIÓN S.L. ofrece soluciones técnicas de topografía adaptadas a proyectos de edificación e infraestructuras en Granada. Combinamos experiencia en obra y equipos modernos para entregar resultados fiables y listos para ejecución.</p>
+                <p>Ayudar a nuestros clientes a ejecutar proyectos con seguridad y precisión, aportando mediciones y replanteos que reduzcan riesgos y costes.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">Compromiso con la calidad</div>
+                <div class="value-card">Precisión técnica</div>
+                <div class="value-card">Innovación en procesos</div>
+                <div class="value-card">Atención personalizada</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">Servicios profesionales</h2>
+            <p class="section-subtitle">Soluciones técnicas especializadas para proyectos de construcción en Granada</p>
+            <div class="services-grid">
+                <div class="card">
+                    <h3>Levantamientos topográficos</h3>
+                    <p>Realizamos levantamientos topográficos con estación total, GNSS y dron. Entregamos DWG, MDT y PDF técnico listos para proyecto y obra. Tiempo estimado: 3–7 días (según alcance).</p>
+                    <ul>
+                        <li>Modelos digitales (MDT/DTM)</li>
+                        <li>Planos en AutoCAD/GeoJSON</li>
+                        <li>Puntos cotados y curvas de nivel</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Replanteos y control de obra</h3>
+                    <p>Control topográfico de ejecución, seguimiento de deformaciones y replanteo de referencias y geometrías para asegurar tolerancias. Tiempo estimado: según proyecto.</p>
+                    <ul>
+                        <li>Replanteos en planta y alzado</li>
+                        <li>Control de desviaciones</li>
+                        <li>Mediciones periódicas en obra</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>MDT, volúmenes y cubicaciones</h3>
+                    <p>Generamos modelos digitales y cálculo de volúmenes para movimientos de tierra, seguimiento de unidades de obra y estimación de costes. Tiempo estimado: 2–5 días.</p>
+                    <ul>
+                        <li>Cálculo de volúmenes por malla</li>
+                        <li>Comparativa entre superficies</li>
+                        <li>Visualización 3D para obra</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Asesoramiento técnico y apoyo</h3>
+                    <p>Apoyo técnico desde la fase de proyecto hasta la ejecución: revisión de mediciones, criterios de replanteo y medidas correctoras. Consultas disponibles.</p>
+                    <ul>
+                        <li>Asesoría en proyecto y obra</li>
+                        <li>Revisión de planos y topografías</li>
+                        <li>Soluciones prácticas en campo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catastro" class="section">
+        <div class="container" style="max-width: 1100px;">
+            <h2 class="section-title">Catastro y Registro</h2>
+            <h3 class="section-subtitle-large">Medimos, tramitamos y te acompañamos</h3>
+            <p class="section-content">Ayudamos a resolver la documentación de tu parcela o vivienda: certificaciones catastrales, rectificaciones de superficie y apoyo para inscribir en Registro.</p>
+            <p class="section-content">En Periplos TAC realizamos las mediciones y los informes técnicos que piden Catastro y el Registro de la Propiedad. Te lo hacemos sencillo: medición profesional, documento listo y apoyo administrativo.</p>
+            
+            <div class="catastro-grid">
+                <div class="card">
+                    <h4>Certificaciones catastrales</h4>
+                    <p>Medición y certificación oficial de superficie para Catastro con coordenadas georreferenciadas.</p>
+                </div>
+                <div class="card">
+                    <h4>Rectificaciones de superficie</h4>
+                    <p>Corrección de diferencias entre superficie real y catastral con informe técnico firmado.</p>
+                </div>
+                <div class="card">
+                    <h4>Apoyo para Registro</h4>
+                    <p>Documentación técnica y acompañamiento en trámites de inscripción registral.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">Proyectos realizados</h2>
+            <p class="section-subtitle">Algunos de nuestros trabajos más recientes en Granada</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('attached_assets/stock_images/construction_bluepri_e2ecf088.jpg');"></div>
+                    <div class="project-content">
+                        <span class="project-category">Levantamiento y replanteo</span>
+                        <h3>Urbanización residencial Peligros</h3>
+                        <p>Levantamiento completo de 12.000 m² y replanteo de viales, redes de saneamiento y alumbrado público.</p>
+                        <span class="project-year">Año: 2024</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('attached_assets/stock_images/professional_surveyi_99385b7f.jpg');"></div>
+                    <div class="project-content">
+                        <span class="project-category">Control de obra</span>
+                        <h3>Edificio residencial Granada Centro</h3>
+                        <p>Control topográfico de ejecución en todas las fases de construcción de edificio de 8 plantas.</p>
+                        <span class="project-year">Año: 2024</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('attached_assets/stock_images/construction_site_ae_7d9ac72b.jpg');"></div>
+                    <div class="project-content">
+                        <span class="project-category">MDT y volúmenes</span>
+                        <h3>Cubicación de movimiento de tierras</h3>
+                        <p>Generación de MDT y cálculo de volúmenes para proyecto de infraestructura viaria de 2 km.</p>
+                        <span class="project-year">Año: 2023</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('attached_assets/stock_images/modern_architecture__2e67358c.jpg');"></div>
+                    <div class="project-content">
+                        <span class="project-category">Catastro y Registro</span>
+                        <h3>Certificación catastral vivienda unifamiliar</h3>
+                        <p>Levantamiento, certificación y tramitación completa para rectificación de superficie en Catastro.</p>
+                        <span class="project-year">Año: 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <div class="container">
+            <h2 class="section-title">Ubicación y contacto</h2>
+            <p class="section-subtitle">Pida presupuesto sin compromiso</p>
+            
+            <div class="contact-grid">
+                <div class="card">
+                    <h3>Dirección</h3>
+                    <p>
+                        Calle Martin Luther King, 82<br>
+                        18210 Peligros<br>
+                        Granada, España
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Contacto</h3>
+                    <p>
+                        <strong>Teléfono:</strong> <a href="tel:+34625335815">625 33 58 15</a><br>
+                        <strong>Email:</strong> <a href="mailto:contacto@periplos.es">contacto@periplos.es</a><br>
+                        <strong>Horario:</strong> Lun-Vie 09:00–18:00
+                    </p>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3175.3!2d-3.6!3d37.23!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDE0JzAwLjAiTiAzwrAzNicwMC4wIlc!5e0!3m2!1ses!2ses!4v1234567890"
+                    width="100%" 
+                    height="400" 
+                    style="border:0; border-radius: 12px;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p><strong>PERIPLOS TOPOGRAFÍA APLICADA A LA CONSTRUCCIÓN SL</strong></p>
+                <p>CIF: B18505925</p>
+                <p>Calle Martin Luther King, 82, 18210 Peligros, Granada</p>
+                <p>Teléfono: <a href="tel:+34625335815">625 33 58 15</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/34625335815?text=Hola%20PERIPLOS%20TAC" class="whatsapp-float" target="_blank" title="Contactar por WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            mobileToggle.classList.toggle('active');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - offset;
+                    
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    mobileMenu.classList.remove('active');
+                    mobileToggle.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
